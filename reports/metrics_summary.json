@@ -1,0 +1,140 @@
+{
+  "project": "Güncel Yapay Zeka Uygulamaları",
+  "datasets": {
+    "iris": {
+      "meta": {
+        "name": "iris",
+        "title": "Iris Çiçek Türleri",
+        "filename": "G01_Iris_Cicekleri.csv",
+        "target": "species",
+        "task": "classification",
+        "shape": [
+          150,
+          5
+        ],
+        "missing_values": 0,
+        "class_distribution": {
+          "0": 50,
+          "1": 50,
+          "2": 50
+        }
+      },
+      "best_model": "LogisticRegression",
+      "results": [
+        {
+          "Model": "LogisticRegression",
+          "Accuracy": 0.9333,
+          "Macro_F1": 0.9333,
+          "CV_Macro_F1_Mean": 0.9532,
+          "CV_Macro_F1_Std": 0.0453
+        },
+        {
+          "Model": "KNN (k=5)",
+          "Accuracy": 0.9333,
+          "Macro_F1": 0.9327,
+          "CV_Macro_F1_Mean": 0.9733,
+          "CV_Macro_F1_Std": 0.025
+        },
+        {
+          "Model": "RandomForest",
+          "Accuracy": 0.9,
+          "Macro_F1": 0.8997,
+          "CV_Macro_F1_Mean": 0.9598,
+          "CV_Macro_F1_Std": 0.039
+        }
+      ],
+      "figure": "reports/figures/iris_model_comparison.png"
+    },
+    "wine": {
+      "meta": {
+        "name": "wine",
+        "title": "Şarap Kimyasal Ölçümleri",
+        "filename": "G02_Kimyasal_Olcumler.csv",
+        "target": "wine_class",
+        "task": "classification",
+        "shape": [
+          178,
+          14
+        ],
+        "missing_values": 0,
+        "class_distribution": {
+          "0": 59,
+          "1": 71,
+          "2": 48
+        }
+      },
+      "best_model": "RandomForest",
+      "results": [
+        {
+          "Model": "LogisticRegression",
+          "Accuracy": 0.9722,
+          "Macro_F1": 0.971,
+          "CV_Macro_F1_Mean": 0.9829,
+          "CV_Macro_F1_Std": 0.014
+        },
+        {
+          "Model": "SVM (RBF)",
+          "Accuracy": 0.9722,
+          "Macro_F1": 0.971,
+          "CV_Macro_F1_Mean": 0.9834,
+          "CV_Macro_F1_Std": 0.0219
+        },
+        {
+          "Model": "RandomForest",
+          "Accuracy": 1.0,
+          "Macro_F1": 1.0,
+          "CV_Macro_F1_Mean": 0.9784,
+          "CV_Macro_F1_Std": 0.0196
+        }
+      ],
+      "figure": "reports/figures/wine_model_comparison.png"
+    },
+    "diabetes": {
+      "meta": {
+        "name": "diabetes",
+        "title": "Diyabet İlerleme Skoru",
+        "filename": "G03_Diyabet_Ilerleme_Verisi.csv",
+        "target": "progression_score",
+        "task": "regression",
+        "shape": [
+          442,
+          11
+        ],
+        "missing_values": 0,
+        "target_summary": {
+          "min": 25.0,
+          "max": 346.0,
+          "mean": 152.13
+        }
+      },
+      "best_model": "GradientBoostingRegressor",
+      "results": [
+        {
+          "Model": "Ridge",
+          "MAE": 42.81,
+          "RMSE": 53.78,
+          "R2": 0.4541,
+          "CV_R2_Mean": 0.4791,
+          "CV_R2_Std": 0.0834
+        },
+        {
+          "Model": "RandomForestRegressor",
+          "MAE": 44.58,
+          "RMSE": 54.76,
+          "R2": 0.4341,
+          "CV_R2_Mean": 0.4272,
+          "CV_R2_Std": 0.0946
+        },
+        {
+          "Model": "GradientBoostingRegressor",
+          "MAE": 44.53,
+          "RMSE": 53.73,
+          "R2": 0.455,
+          "CV_R2_Mean": 0.4179,
+          "CV_R2_Std": 0.0878
+        }
+      ],
+      "figure": "reports/figures/diabetes_regression.png"
+    }
+  }
+}
